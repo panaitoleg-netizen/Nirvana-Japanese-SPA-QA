@@ -1,0 +1,18 @@
+Nirvana QA v3.2 — Evidence update, 12-Dec-2026
+New evidence IDs: EVID-031 through EVID-044.
+See test-artifacts/Execution_Defect_Evidence_Register.xlsx and test-artifacts/Evidence_Quality_Register.xlsx.
+
+EVID-031 | Homepage / session context | Homepage screenshot; contextual session evidence, not defect evidence.
+EVID-032 | Gift Certificates / baseline form | Gift Certificate form with Recipient name field and 40-character label; baseline context.
+EVID-033 | BUG-GC-002 / Recipient name over-limit | Recipient name field labelled up to 40 characters contains a longer visible string; preview reflects the entered text. Supports BUG-GC-002.
+EVID-034 | BUG-PREM-001 / Premium Lotus option | Premium Lotus card shows For one unavailable/disabled while For a couple is selected. Supports BUG-PREM-001.
+EVID-035 | Checkout / Phone numeric input and link context | Checkout screenshot with numeric Phone value and both Company Policy and Privacy links visible; supports checkout context.
+EVID-036 | BUG-CHECK-001 / Phone arbitrary text | Checkout Phone field contains arbitrary alphabetic text. Supports BUG-CHECK-001.
+EVID-037 | BUG-CHECK-001 / Phone arbitrary text | Checkout Phone field retains arbitrary alphabetic text. Supports BUG-CHECK-001.
+EVID-038 | BUG-CHECK-001 / Phone mixed input | Checkout Phone field contains mixed alphanumeric input. Supports BUG-CHECK-001.
+EVID-039 | BUG-CHECK-001 / Phone mixed input | Checkout Phone field contains a longer mixed alphanumeric value. Supports BUG-CHECK-001.
+EVID-040 | BUG-CHECK-001 / Phone value retained | Checkout Phone field retains an alphanumeric value after focus leaves the field; no inline validation error is visible. Supports BUG-CHECK-001.
+EVID-041 | BUG-CHECK-002 / Company Policy destination | Company Policy content and /en/policyen/ destination are visible. Supports destination identification; does not independently prove the click path.
+EVID-042 | BUG-GC-002 / Recipient name over-limit | Recipient name field labelled up to 40 characters contains a longer visible string and is reflected in the certificate preview. Supports BUG-GC-002.
+EVID-043 | BUG-CHECK-002 / Company Policy destination | Company Policy content and /en/policyen/ destination are visible. Supports destination identification; click-path confirmation remains user-reported.
+EVID-044 | BUG-GC-001 / Greeting negative counter | Greeting field shows Characters remaining: -6. Direct visual evidence for BUG-GC-001.
