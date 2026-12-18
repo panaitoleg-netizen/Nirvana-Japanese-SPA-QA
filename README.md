@@ -2,13 +2,13 @@
 
 **Portfolio version:** v3.2 — Final documentation set (partial evidence bundle)  
 **Phase:** 1 — English-language desktop website  
-**Documentation status:** Finalized for portfolio review. The evidence bundle is partial: 14 of 44 indexed evidence files are physically included. This is a QA-authored portfolio and is not represented as approved by the website owner or product owner.  
+**Review status:** The documentation package is organized for portfolio review. It includes 80 selected completed checks derived from 112 exploratory records, six open defects and traceable supporting documentation. The evidence bundle is partial: 14 of 44 indexed evidence files are included.  
 **Test approach:** Exploratory manual testing, retrospective test-case structuring, defect reporting and traceability  
-**Session / evidence update:** 12 December 2026
+**Evidence update:** 12 December 2026
 
 ## Project overview
 
-This portfolio documents exploratory manual QA of the public-facing Nirvana Japanese SPA website. The original execution log contains **112 exploratory records** (`EX-001`–`EX-112`). From those records, **80 completed checks with PASS or FAIL outcomes** were selected and structured as test cases. This is a retrospective documentation and traceability exercise, not a claim that a new formal test cycle was executed.
+This portfolio documents exploratory manual QA of the public-facing Nirvana Japanese SPA website. The original execution log contains **112 exploratory records** (EX-001–EX-112). From those records, **80 completed checks with PASS or FAIL outcomes** were selected and structured as test cases. This is a retrospective documentation and traceability exercise.
 
 ### Recorded results
 
@@ -22,7 +22,7 @@ This portfolio documents exploratory manual QA of the public-facing Nirvana Japa
 | Evidence IDs in the register | 44 |
 | Screenshot files physically included | 14 (EVID-031–EVID-044) |
 
-The 80-case result and the 112-record exploratory log are different views of the same historical work. The 80 selected cases were **not rerun** during documentation preparation. Do not interpret 71/80 as a fresh formal execution pass rate.
+The 80 selected checks are a curated subset of the exploratory records, not a new formal test cycle. They were not rerun during documentation preparation, so 71/80 must not be interpreted as a fresh formal execution pass rate.
 
 ## What was covered
 
@@ -45,7 +45,7 @@ The 80-case result and the 112-record exploratory log are different views of the
 | BUG-CHECK-001 | Phone field accepts arbitrary characters and one-digit input; acceptance criteria need clarification | Open |
 | BUG-CHECK-002 | Privacy link opens the Company Policy destination | Open |
 
-The 12-Dec-2026 evidence update adds 14 screenshot files (`EVID-031`–`EVID-044`) for the Greeting negative counter, Recipient name over-limit behavior, Premium Lotus option, Checkout Phone input and Company Policy destination. The register contains 44 evidence IDs (`EVID-001`–`EVID-044`), but only the 14 files from the 12-Dec update are physically included; earlier evidence IDs remain historical references in the registers and are not bundled here. For BUG-CHECK-002, screenshots show the Checkout links and destination page; the exact Privacy-click path remains supported by the tester's confirmation rather than a continuous click recording.
+The 12-Dec-2026 evidence update adds 14 screenshot files (EVID-031–EVID-044) covering the Greeting counter, Recipient name boundary, Premium Lotus option, Checkout Phone input and Company Policy destination. The evidence register indexes 44 IDs (EVID-001–EVID-044), but only the 14 files from the 12-Dec update are included. Earlier IDs remain historical references in the registers and are not bundled here. For BUG-CHECK-002, screenshots show the Checkout links and destination page; the exact Privacy-click path remains supported by tester confirmation rather than a continuous click recording.
 
 No defect is marked fixed. No fix-and-retest evidence is claimed.
 
@@ -56,19 +56,7 @@ No defect is marked fixed. No fix-and-retest evidence is claimed.
 ├── README.md
 ├── DOCUMENT_STATUS.txt
 ├── docs/
-│   ├── Nirvana_SRS_v3.2_Final.docx
-│   ├── Nirvana_STP_v3.2_Final.docx
-│   ├── Nirvana_STD_v3.1_80_Completed_Test_Cases.docx
-│   ├── Nirvana_Test_Summary_Report_v3.1.docx
-│   ├── QA_Project_Interview_Guide_v3.2.docx
-│   └── PORTFOLIO_AUDIT_NOTES.md
 ├── test-artifacts/
-│   ├── RTM.xlsx
-│   ├── Test_Cases.xlsx
-│   ├── Scenario_Inventory.xlsx
-│   ├── Risk_Register.xlsx
-│   ├── Execution_Defect_Evidence_Register.xlsx
-│   └── Evidence_Quality_Register.xlsx
 ├── evidence/
 │   ├── Evidence_Update_Index_2026-12-12.txt
 │   └── screenshots_2026-12-12/
@@ -79,19 +67,20 @@ No defect is marked fixed. No fix-and-retest evidence is claimed.
 
 ## Test documentation
 
-- `docs/Nirvana_SRS_v3.2_Final.docx` — observation-based requirements baseline
-- `docs/Nirvana_STP_v3.2_Final.docx` — scope, strategy, environment, entry/exit criteria and safety boundaries
-- `docs/Nirvana_STD_v3.1_80_Completed_Test_Cases.docx` — 80 selected completed checks
-- `docs/Nirvana_Test_Summary_Report_v3.1.docx` — results, defects and limitations
-- `docs/QA_Project_Interview_Guide_v3.2.docx` — interview preparation
-- `test-artifacts/RTM.xlsx` — requirements traceability
-- `test-artifacts/Test_Cases.xlsx` — test-case workbook
-- `test-artifacts/Scenario_Inventory.xlsx` — scenario inventory
-- `test-artifacts/Risk_Register.xlsx` — project risks
-- `test-artifacts/Execution_Defect_Evidence_Register.xlsx` — 112 exploratory records, six defects and evidence inventory
-- `test-artifacts/Evidence_Quality_Register.xlsx` — evidence classification and quality notes
-- `evidence/screenshots_2026-12-12/` — 14 original screenshots from the 12-Dec evidence update
-- `reports/Nirvana_QA_Portfolio_Summary_v3.2.pdf` — concise portfolio summary
+- docs/Nirvana_SRS_v3.2_Final.docx — observation-based requirements baseline
+- docs/Nirvana_STP_v3.2_Final.docx — scope, strategy, environment, entry/exit criteria and safety boundaries
+- docs/Nirvana_STD_v3.1_80_Completed_Test_Cases.docx — 80 selected completed checks
+- docs/Nirvana_Test_Summary_Report_v3.1.docx — results, defects and limitations
+- docs/QA_Project_Interview_Guide_v3.2.docx — interview preparation
+- docs/PORTFOLIO_AUDIT_NOTES.md — packaging and consistency notes
+- test-artifacts/RTM.xlsx — requirements traceability
+- test-artifacts/Test_Cases.xlsx — test-case workbook
+- test-artifacts/Scenario_Inventory.xlsx — scenario inventory
+- test-artifacts/Risk_Register.xlsx — project risks
+- test-artifacts/Execution_Defect_Evidence_Register.xlsx — 112 exploratory records, six defects and evidence inventory
+- test-artifacts/Evidence_Quality_Register.xlsx — evidence classification and quality notes
+- evidence/screenshots_2026-12-12/ — 14 original screenshots from the 12-Dec evidence update
+- reports/Nirvana_QA_Portfolio_Summary_v3.2.pdf — concise portfolio summary
 
 ## Traceability status
 
@@ -133,10 +122,10 @@ These are requirement-row counts, not test-case counts. A requirement may map to
 The documentation package is organized for portfolio review. The evidence bundle remains partial and requires a final content and publication-rights check before it is described as fully cleared for public release.
 
 - [x] Documentation and test artifacts are grouped into dedicated folders.
-- [x] The 14 included screenshots are stored under `evidence/screenshots_2026-12-12/`.
-- [x] README file paths match the repository structure.
+- [x] The 14 included screenshots are stored under evidence/screenshots_2026-12-12/.
+- [x] README paths match the repository structure.
 - [ ] Verify all screenshot values are synthetic and contain no real personal, account or payment information.
 - [ ] Confirm that the screenshots are cleared for public redistribution.
 - [ ] Complete the final human review of evidence and supporting documents.
 
-The 80-case results, six open defects, 44 indexed evidence IDs and 14 included screenshots are retained as documented. No new execution, retest, defect fix or publication authorization is implied.
+The 80 selected checks, six open defects, 44 indexed evidence IDs and 14 included screenshots are retained as documented. No new execution, retest, defect fix or publication authorization is implied.
