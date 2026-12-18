@@ -130,13 +130,13 @@ These are requirement-row counts, not test-case counts. A requirement may map to
 
 ## Publication readiness
 
-<mark>Pending final content and authorization review before treating the evidence bundle as fully cleared for public release.</mark>
+The documentation package is organized for portfolio review. The evidence bundle remains partial and requires a final content and publication-rights check before it is described as fully cleared for public release.
 
-- [x] Document files and supporting artifacts are organized into dedicated folders.
-- [x] Screenshot files are stored under `evidence/screenshots_2026-12-12/`, not in the repository root.
-- [x] The README paths match the current repository layout.
-- [ ] Inspect every included screenshot and displayed value to confirm the data is synthetic and contains no real personal, account or payment information.
-- [ ] Confirm that the screenshots may be redistributed publicly; public accessibility of a website does not by itself establish permission to republish screenshots.
-- [ ] Complete a final human review of the evidence and documents before presenting the evidence bundle as publication-cleared.
+- [x] Documentation and test artifacts are grouped into dedicated folders.
+- [x] The 14 included screenshots are stored under `evidence/screenshots_2026-12-12/`.
+- [x] README file paths match the repository structure.
+- [ ] Verify all screenshot values are synthetic and contain no real personal, account or payment information.
+- [ ] Confirm that the screenshots are cleared for public redistribution.
+- [ ] Complete the final human review of evidence and supporting documents.
 
-The repository structure and README were updated on 18 December 2026. The original test results, defect states and partial-evidence disclosure have been preserved. No additional test execution, defect retest or authorization has been claimed.
+The 80-case results, six open defects, 44 indexed evidence IDs and 14 included screenshots are retained as documented. No new execution, retest, defect fix or publication authorization is implied.
