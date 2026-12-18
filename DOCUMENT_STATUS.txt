@@ -1,8 +1,17 @@
 NIRVANA JAPANESE SPA — QA PORTFOLIO v3.2
 
-STATUS: FINAL DOCUMENTATION SET; EVIDENCE BUNDLE IS PARTIAL AND EXPLICITLY DISCLOSED.
-The portfolio documents are QA-authored and are not represented as approved by the website owner/product owner.
+STATUS: DOCUMENTATION PACKAGE ORGANIZED FOR PORTFOLIO REVIEW; EVIDENCE BUNDLE IS PARTIAL.
+The portfolio is QA-authored and is not represented as approved by the website owner/product owner.
 
-Historical execution data and project limitations are preserved as recorded. The 80 selected cases were not rerun during documentation preparation. Regression testing was not performed.
+Testing basis:
+- 112 exploratory execution records were retained.
+- 80 completed checks were selected from those records and structured as test cases (71 PASS, 9 FAIL).
+- The selected 80 checks were not rerun during documentation preparation.
+- Six defects remain open; regression testing and fix retests were not performed.
 
-Evidence packaging: the registers index 44 evidence IDs (EVID-001–EVID-044). This ZIP physically contains 14 screenshot files, EVID-031–EVID-044. Earlier evidence IDs remain historical references and are not included as image files in this archive.
+Evidence packaging:
+- The registers index 44 evidence IDs (EVID-001–EVID-044).
+- 14 screenshot files (EVID-031–EVID-044) are physically included under evidence/screenshots_2026-12-12/.
+- Earlier evidence IDs remain historical references and are not included as image files in this archive.
+
+No new execution, defect fix, retest or publication authorization is claimed.
