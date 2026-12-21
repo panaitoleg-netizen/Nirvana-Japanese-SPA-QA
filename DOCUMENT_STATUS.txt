@@ -1,17 +1,23 @@
-NIRVANA JAPANESE SPA — QA PORTFOLIO v3.2
+NIRVANA JAPANESE SPA — QA PORTFOLIO v4.0 (DOCUMENTATION REWORK)
 
-STATUS: DOCUMENTATION PACKAGE ORGANIZED FOR PORTFOLIO REVIEW; EVIDENCE BUNDLE IS PARTIAL.
-The portfolio is QA-authored and is not represented as approved by the website owner/product owner.
+STATUS: DOCUMENTATION RECONCILED FOR PORTFOLIO REVIEW; PUBLICATION CLEARANCE IS CONDITIONAL.
 
-Testing basis:
-- 112 exploratory execution records were retained.
-- 80 completed checks were selected from those records and structured as test cases (71 PASS, 9 FAIL).
-- The selected 80 checks were not rerun during documentation preparation.
-- Six defects remain open; regression testing and fix retests were not performed.
+Historical testing basis:
+- 112 exploratory records: 90 PASS, 9 FAIL, 5 PARTIAL, 1 BLOCKED, 1 NOT TESTED, 6 OBSERVATION.
+- 80 selected completed checks: 71 PASS, 9 FAIL.
+- The 80 selected checks are a subset of the 112 exploratory records and were not rerun during v4.0 documentation work.
+- Six confirmed defects remain open. No fix or retest is claimed.
+- RTM: 60 requirement rows (37 PASS, 8 FAIL, 11 NOT TESTED, 4 DEFERRED).
 
-Evidence packaging:
-- The registers index 44 evidence IDs (EVID-001–EVID-044).
-- 14 screenshot files (EVID-031–EVID-044) are physically included under evidence/screenshots_2026-12-12/.
-- Earlier evidence IDs remain historical references and are not included as image files in this archive.
+Evidence:
+- 44 evidence IDs indexed.
+- 14 screenshot files included (EVID-031–EVID-044).
+- Earlier evidence IDs are historical register references; not all source images are bundled.
+- Some outcomes rely on verbal confirmation. These are not represented as screenshots.
 
-No new execution, defect fix, retest or publication authorization is claimed.
+Publication gates still open:
+- Review all screenshots for personal/account/payment information.
+- Confirm redistribution rights for included screenshots and images.
+- Complete final human review of evidence and supporting documents.
+
+No new execution, retest, defect fix, transaction or publication authorization is claimed.
