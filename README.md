@@ -121,5 +121,3 @@ These are requirement-row counts, not test-case counts. A requirement may map to
 ## Publication note
 
 > Working portfolio draft. Only 14 of 44 indexed screenshots (`EVID-031`–`EVID-044`) are included here, using synthetic test data. I haven't done a formal privacy or screenshot-licensing sign-off, so treat this bundle as an in-progress review set.
-
-This portfolio is prepared for review. The evidence bundle is partial (14 screenshot files from 44 indexed evidence IDs). The repository does not claim formal approval of screenshot redistribution rights or a completed manual privacy review. Only synthetic test data is intended; reviewers should not infer that publication clearance has been independently certified.
