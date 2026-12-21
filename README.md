@@ -2,6 +2,7 @@
 
 **Portfolio baseline:** v4.0 — documentation consistency rework  
 **Scope:** Phase 1 — English-language desktop website  
+**Test environment recorded:** macOS / Google Chrome (exact versions and viewport were not consistently captured)  
 **Project type:** Independent, QA-authored portfolio exercise; not an audit commissioned or approved by the website owner.
 
 ## Executive overview
@@ -102,16 +103,9 @@ The RTM contains 60 requirement rows: 37 PASS, 8 FAIL, 11 NOT TESTED and 4 DEFER
 
 The SRS is a QA-authored, observation-based working baseline, not a client-approved specification. Requirements that depend on unclear product rules—especially phone-number formats and ambiguous catalogue combinations—must remain subject to clarification rather than tester-invented acceptance criteria.
 
-## Publication checklist
+## Publication note
 
-- [ ] Review all included screenshots for personal, account or payment information.
-- [ ] Confirm public redistribution rights for every screenshot and image.
-- [ ] Complete final human review of evidence and supporting documents.
-- [x] Reconcile historical execution counts and distinguish units of measurement.
-- [x] State the partial evidence bundle and evidence limitations.
-- [x] Preserve open defects and avoid unsupported fix/retest claims.
-
-The project is organized for portfolio review, but the three manual publication checks above remain open. It must not be described as fully cleared for public redistribution until they are completed.
+This repository is organized for portfolio review. The included evidence bundle is partial (14 screenshots from 44 indexed evidence IDs). Before describing the material as fully cleared for public redistribution, a human reviewer must confirm that screenshots contain no personal/account/payment information and that the screenshot rights permit redistribution. These checks are not represented as completed in this README.
 
 ## 60-second interview summary
 
