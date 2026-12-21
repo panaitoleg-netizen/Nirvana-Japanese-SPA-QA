@@ -1,131 +1,118 @@
 # Nirvana Japanese SPA — Manual QA Portfolio
 
-**Portfolio version:** v3.2 — Final documentation set (partial evidence bundle)  
-**Phase:** 1 — English-language desktop website  
-**Review status:** The documentation package is organized for portfolio review. It includes 80 selected completed checks derived from 112 exploratory records, six open defects and traceable supporting documentation. The evidence bundle is partial: 14 of 44 indexed evidence files are included.  
-**Test approach:** Exploratory manual testing, retrospective test-case structuring, defect reporting and traceability  
-**Evidence update:** 12 December 2026
+**Portfolio baseline:** v4.0 — documentation consistency rework  
+**Scope:** Phase 1 — English-language desktop website  
+**Project type:** Independent, QA-authored portfolio exercise; not an audit commissioned or approved by the website owner.
 
-## Project overview
+## Executive overview
 
-This portfolio documents exploratory manual QA of the public-facing Nirvana Japanese SPA website. The original execution log contains **112 exploratory records** (EX-001–EX-112). From those records, **80 completed checks with PASS or FAIL outcomes** were selected and structured as test cases. This is a retrospective documentation and traceability exercise.
+This project documents risk-based exploratory manual testing of the public-facing Nirvana Japanese SPA website. It demonstrates requirements analysis, test design, execution recording, defect reporting, traceability, evidence classification and test reporting.
 
-### Recorded results
+The portfolio preserves the original historical test work. The v4.0 rework is a documentation and consistency update; it is **not a new execution cycle**.
 
-| Measure | Result |
-|---|---:|
-| Exploratory execution records | 112 |
-| Selected completed checks structured as test cases | 80 |
-| PASS among selected checks | 71 |
-| FAIL among selected checks | 9 |
-| Confirmed open defects | 6 |
-| Evidence IDs in the register | 44 |
-| Screenshot files physically included | 14 (EVID-031–EVID-044) |
+## Results at a glance
 
-The 80 selected checks are a curated subset of the exploratory records, not a new formal test cycle. They were not rerun during documentation preparation, so 71/80 must not be interpreted as a fresh formal execution pass rate.
+| Measure | Historical result | Interpretation |
+|---|---:|---|
+| Exploratory execution records | 112 | EX-001–EX-112 |
+| Exploratory record outcomes | 90 PASS / 9 FAIL / 5 PARTIAL / 1 BLOCKED / 1 NOT TESTED / 6 OBSERVATION | Source execution-log totals |
+| Selected completed checks structured as test cases | 80 | Curated from source records with PASS or FAIL |
+| Selected check outcomes | 71 PASS / 9 FAIL | Retrospective subset; not rerun during documentation updates |
+| Confirmed open defects | 6 | No fix or retest is claimed |
+| RTM requirement rows | 60 | 37 PASS / 8 FAIL / 11 NOT TESTED / 4 DEFERRED |
+| Evidence IDs indexed | 44 | EVID-001–EVID-044 |
+| Screenshot files included | 14 | EVID-031–EVID-044 |
 
-## What was covered
+**Important distinction:** the 112 exploratory records, the 80 selected structured checks and the 60 RTM requirement rows are different units. The 71/80 result is not a new formal test-cycle pass rate and does not establish exhaustive website coverage.
 
-- Homepage and navigation
-- Treatments and packages
-- Gift Certificates, including 40-character recipient-name and 50-character greeting boundaries
-- Cart add/update/remove and total calculations
+## Scope
+
+### In scope
+- Homepage and main navigation
+- Treatments and package catalogue, including selected categories and options
+- Gift Certificates: amount/program/guest selections, preview, input boundaries and basket behavior
 - About Us and Photo Gallery
 - Company Policy and selected footer/contact links
-- Checkout required fields, basic input validation, consent controls and visible links before order submission
+- Safe basket add/view/update/remove behavior
+- Checkout page visibility, required-field and client-side validation, consent controls and visible links before order submission
+
+### Out of scope
+- Hebrew/Russian localization verification (Phase 2)
+- Mobile/tablet and responsive-layout coverage
+- Regression testing and post-fix retesting
+- Backend, API, database and third-party internals
+- Order submission, payment-card entry, payment authorization, purchase confirmation, real transactions and iCount
 
 ## Open defects
 
-| Defect ID | Summary | Status |
+| ID | Summary | Status |
 |---|---|---|
 | BUG-GC-001 | Greeting accepts more than 50 characters; remaining counter becomes negative | Open |
 | BUG-GC-002 | Recipient name accepts more than the stated 40-character maximum | Open |
 | BUG-PREM-001 | Premium Lotus “For One” option is disabled | Open |
-| BUG-ABOUT-001 | Unexpected standalone “M” before “About us on TV” | Open |
-| BUG-CHECK-001 | Phone field accepts arbitrary characters and one-digit input; acceptance criteria need clarification | Open |
+| BUG-ABOUT-001 | Unexpected standalone “M” appears before “About us on TV” and persists after refresh | Open |
+| BUG-CHECK-001 | Phone field accepts arbitrary characters and a one-digit value; accepted formats require product clarification | Open |
 | BUG-CHECK-002 | Privacy link opens the Company Policy destination | Open |
 
-The 12-Dec-2026 evidence update adds 14 screenshot files (EVID-031–EVID-044) covering the Greeting counter, Recipient name boundary, Premium Lotus option, Checkout Phone input and Company Policy destination. The evidence register indexes 44 IDs (EVID-001–EVID-044), but only the 14 files from the 12-Dec update are included. Earlier IDs remain historical references in the registers and are not bundled here. For BUG-CHECK-002, screenshots show the Checkout links and destination page; the exact Privacy-click path remains supported by tester confirmation rather than a continuous click recording.
+The six defect records are retained as reported. Severity and priority are provisional wherever the source register says so. No defect is marked fixed.
 
-No defect is marked fixed. No fix-and-retest evidence is claimed.
+## Evidence integrity
 
-## Repository structure
+- 44 evidence IDs are indexed in the source registers.
+- 14 screenshot files (EVID-031–EVID-044) are included in this repository.
+- Earlier IDs EVID-001–EVID-030 are historical register references, not image files in this repository.
+- Some checks are supported by tester verbal confirmation. These are explicitly distinguished from screenshot evidence.
+- For BUG-CHECK-002, screenshots identify the Company Policy destination but do not independently prove the exact Privacy-link click path. The click path remains tester-reported.
+- No evidence has been fabricated or upgraded from verbal confirmation to direct visual proof.
 
-```text
-.
-├── README.md
-├── DOCUMENT_STATUS.txt
-├── docs/
-├── test-artifacts/
-├── evidence/
-│   ├── Evidence_Update_Index_2026-12-12.txt
-│   └── screenshots_2026-12-12/
-│       └── EVID-031 ... EVID-044 (.webp)
-└── reports/
-    └── Nirvana_QA_Portfolio_Summary_v3.2.pdf
-```
+## Test environment and data
 
-## Test documentation
+The historical context is macOS desktop / Google Chrome. Exact OS build, Chrome version and viewport were not consistently captured in the source execution log. They are therefore not invented or retroactively asserted.
 
-- docs/Nirvana_SRS_v3.2_Final.docx — observation-based requirements baseline
-- docs/Nirvana_STP_v3.2_Final.docx — scope, strategy, environment, entry/exit criteria and safety boundaries
-- docs/Nirvana_STD_v3.1_80_Completed_Test_Cases.docx — 80 selected completed checks
-- docs/Nirvana_Test_Summary_Report_v3.1.docx — results, defects and limitations
-- docs/QA_Project_Interview_Guide_v3.2.docx — interview preparation
-- docs/PORTFOLIO_AUDIT_NOTES.md — packaging and consistency notes
-- test-artifacts/RTM.xlsx — requirements traceability
-- test-artifacts/Test_Cases.xlsx — test-case workbook
-- test-artifacts/Scenario_Inventory.xlsx — scenario inventory
-- test-artifacts/Risk_Register.xlsx — project risks
-- test-artifacts/Execution_Defect_Evidence_Register.xlsx — 112 exploratory records, six defects and evidence inventory
-- test-artifacts/Evidence_Quality_Register.xlsx — evidence classification and quality notes
-- evidence/screenshots_2026-12-12/ — 14 original screenshots from the 12-Dec evidence update
-- reports/Nirvana_QA_Portfolio_Summary_v3.2.pdf — concise portfolio summary
+Synthetic examples include fictional names, test@example.com, boundary strings and dummy phone values. Checkout exploration stopped before order submission. No real personal or payment data, purchase or transaction is claimed.
 
-## Traceability status
+## Repository guide
 
-The RTM contains 60 baseline requirement rows:
+| Path | Purpose |
+|---|---|
+| `docs/Nirvana_SRS_v3.2_Final.docx` | Original observation-based requirements baseline |
+| `docs/Nirvana_STP_v3.2_Final.docx` | Original test plan |
+| `docs/Nirvana_STD_v3.1_80_Completed_Test_Cases.docx` | Original 80 selected completed checks |
+| `docs/Nirvana_Test_Summary_Report_v3.1.docx` | Original test summary |
+| `docs/QA_Project_Interview_Guide_v3.2.docx` | Interview preparation |
+| `docs/PORTFOLIO_REWORK_PLAN_v4.0.md` | Audit findings and rework plan |
+| `docs/SRS_CHANGE_CONTROL_v4.0.md` | SRS scope and requirement-control corrections |
+| `docs/STP_REVIEWED_v4.0.md` | Reconciled strategy, scope, controls and exit criteria |
+| `docs/STD_REVIEWED_v4.0.md` | Test-case semantics, execution interpretation and design-quality corrections |
+| `docs/TEST_SUMMARY_REVIEWED_v4.0.md` | Reconciled historical results and limitations |
+| `test-artifacts/RECONCILIATION_v4.0.md` | Cross-artifact metric and evidence reconciliation |
+| `test-artifacts/RTM.xlsx` | Requirement traceability workbook |
+| `test-artifacts/Test_Cases.xlsx` | Test-case workbook |
+| `test-artifacts/Scenario_Inventory.xlsx` | Scenario inventory |
+| `test-artifacts/Risk_Register.xlsx` | Risk register |
+| `test-artifacts/Execution_Defect_Evidence_Register.xlsx` | Exploratory log, defect and evidence register |
+| `test-artifacts/Evidence_Quality_Register.xlsx` | Evidence classification and quality notes |
+| `evidence/Evidence_Update_Index_2026-12-12.txt` | Descriptions of EVID-031–EVID-044 |
+| `evidence/screenshots_2026-12-12/` | 14 included WebP screenshots |
+| `reports/Nirvana_QA_Portfolio_Summary_v3.2.pdf` | Original concise portfolio summary |
 
-| RTM status | Count |
-|---|---:|
-| PASS | 37 |
-| FAIL | 8 |
-| NOT TESTED | 11 |
-| DEFERRED | 4 |
+## Traceability and quality interpretation
 
-These are requirement-row counts, not test-case counts. A requirement may map to several checks. Status applies only to the directly linked recorded evidence.
+The RTM contains 60 requirement rows: 37 PASS, 8 FAIL, 11 NOT TESTED and 4 DEFERRED. These are requirement-level statuses, not test-case counts. A mapped PASS/FAIL applies only to the linked recorded check(s); it must not be generalized to untested options or the whole feature.
 
-## Scope and safety
+The SRS is a QA-authored, observation-based working baseline, not a client-approved specification. Requirements that depend on unclear product rules—especially phone-number formats and ambiguous catalogue combinations—must remain subject to clarification rather than tester-invented acceptance criteria.
 
-- English desktop website, based on the recorded macOS / Google Chrome context.
-- Test documentation states that synthetic test data was used.
-- Checkout testing stopped before order submission and payment.
-- No real personal data, card data, purchase or transaction was used.
-- Hebrew/Russian localization, mobile/tablet, backend/API/database, third-party internals, payment and order completion are outside Phase 1.
-- Regression testing was not performed.
+## Publication checklist
 
-## Limitations and quality notes
+- [ ] Review all included screenshots for personal, account or payment information.
+- [ ] Confirm public redistribution rights for every screenshot and image.
+- [ ] Complete final human review of evidence and supporting documents.
+- [x] Reconcile historical execution counts and distinguish units of measurement.
+- [x] State the partial evidence bundle and evidence limitations.
+- [x] Preserve open defects and avoid unsupported fix/retest claims.
 
-- Some outcomes are based on verbal confirmation rather than screenshots; these are labelled accordingly.
-- Some catalog combinations were only partially checked.
-- Exact browser/OS build and viewport were not consistently captured.
-- The SRS is an observation-based portfolio baseline, not a client-approved specification.
-- Phone-number acceptance criteria require product clarification.
-- A PASS means the recorded check passed; it does not prove exhaustive feature coverage.
+The project is organized for portfolio review, but the three manual publication checks above remain open. It must not be described as fully cleared for public redistribution until they are completed.
 
 ## 60-second interview summary
 
-“I performed exploratory manual testing of an English-language desktop website. I retained 112 exploratory records, selected 80 completed checks and structured them into traceable test documentation. The selected set contains 71 PASS and 9 FAIL. I documented six open defects and prepared an SRS, test plan, test cases, RTM, risk register, execution/evidence register and test summary. I kept checkout testing safe and did not submit a real order or make a payment. I also distinguish screenshot evidence from verbal confirmation and clearly state the project limitations.”
-
-## Publication readiness
-
-The documentation package is organized for portfolio review. The evidence bundle remains partial and requires a final content and publication-rights check before it is described as fully cleared for public release.
-
-- [x] Documentation and test artifacts are grouped into dedicated folders.
-- [x] The 14 included screenshots are stored under evidence/screenshots_2026-12-12/.
-- [x] README paths match the repository structure.
-- [ ] Verify all screenshot values are synthetic and contain no real personal, account or payment information.
-- [ ] Confirm that the screenshots are cleared for public redistribution.
-- [ ] Complete the final human review of evidence and supporting documents.
-
-The 80 selected checks, six open defects, 44 indexed evidence IDs and 14 included screenshots are retained as documented. No new execution, retest, defect fix or publication authorization is implied.
+“I performed exploratory manual testing of an English-language desktop website. I retained 112 exploratory records and selected 80 completed checks for structured test documentation: 71 PASS and 9 FAIL. I documented six open defects and created an SRS, STP, STD, RTM, risk register, execution/evidence register and test summary. I distinguish exploratory records from the selected test-case subset and from requirement-level RTM statuses. I also distinguish screenshot evidence from verbal confirmation. Checkout testing stopped before order submission or payment, and I clearly state the limitations of the project.”
