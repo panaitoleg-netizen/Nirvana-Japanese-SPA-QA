@@ -46,6 +46,8 @@ The portfolio preserves the original historical test work. The v4.0 rework is a 
 
 ## Open defects
 
+**Example report:** [BUG-GC-001 — greeting field exceeds 50 characters](docs/bugs-preview.md).
+
 | ID | Summary | Status |
 |---|---|---|
 | BUG-GC-001 | Greeting accepts more than 50 characters; remaining counter becomes negative | Open |
