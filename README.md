@@ -102,7 +102,7 @@ These are requirement-row counts, not test-case counts. A requirement may map to
 - Test documentation states that synthetic test data was used.
 - Checkout testing stopped before order submission and payment.
 - No real personal data, card data, purchase or transaction was used.
-- Hebrew/Russian localization, mobile/tablet, backend/API/database, third-party internals, payment and order completion are outside Phase 1.
+- Hebrew/Russian localization was not tested in Phase 1; mobile/tablet, backend/API/database, third-party internals, payment and order completion were also outside scope.
 - Regression testing was not performed.
 
 ## Limitations and quality notes
