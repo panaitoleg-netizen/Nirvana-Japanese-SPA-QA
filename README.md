@@ -44,7 +44,7 @@ The 80 selected checks are a curated subset of the exploratory records, not a ne
 | BUG-PREM-001 | Premium Lotus “For One” option is disabled | Open |
 | BUG-ABOUT-001 | Unexpected standalone “M” before “About us on TV” | Open |
 | BUG-CHECK-001 | Phone field accepts arbitrary characters and one-digit input; acceptance criteria need clarification | Open |
-| BUG-CHECK-002 | Privacy link opens the Company Policy destination | Open |
+| [BUG-CHECK-002](evidence/screenshots_2026-12-12/EVID-043_BUG-CHECK-002_Company-Policy-destination.webp) | Privacy link opens the Company Policy destination; destination is evidenced, but the exact click path is tester-reported | Open |
 
 The 12-Dec-2026 evidence update adds 14 screenshot files (EVID-031–EVID-044) covering the Greeting counter, Recipient name boundary, Premium Lotus option, Checkout Phone input and Company Policy destination. The evidence register indexes 44 IDs (EVID-001–EVID-044), but only the 14 files from the 12-Dec update are included. Earlier IDs remain historical references in the registers and are not bundled here. For BUG-CHECK-002, screenshots show the Checkout links and destination page; the exact Privacy-click path remains supported by tester confirmation rather than a continuous click recording.
 
