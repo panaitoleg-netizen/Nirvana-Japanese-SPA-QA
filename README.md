@@ -35,7 +35,7 @@ The 80 selected checks are a curated subset of the exploratory records, not a ne
 
 ## Open defects
 
-**Recruiter-friendly defect previews:** [BUG-GC-001 — greeting input exceeds 50 characters](docs/bugs-preview.md), with [direct screenshot evidence](evidence/screenshots_2026-12-12/EVID-044_BUG-GC-001.webp); and [BUG-CHECK-001 — checkout phone validation and requirements analysis](docs/BUG-CHECK-001-analysis-preview.md), which distinguishes observed behaviour from acceptance criteria that still need product clarification.
+**Quick defect previews::** [BUG-GC-001 — greeting input exceeds 50 characters](docs/bugs-preview.md), with [direct screenshot evidence](evidence/screenshots_2026-12-12/EVID-044_BUG-GC-001.webp); and [BUG-CHECK-001 — checkout phone validation and requirements analysis](docs/BUG-CHECK-001-analysis-preview.md), which distinguishes observed behaviour from acceptance criteria that still need product clarification.
 
 | Defect ID | Summary | Status |
 |---|---|---|
