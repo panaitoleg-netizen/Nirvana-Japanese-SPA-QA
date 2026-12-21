@@ -1,10 +1,9 @@
 # Nirvana Japanese SPA — Manual QA Portfolio
 
-**Portfolio version:** v3.2 — Final documentation set (partial evidence bundle)  
-**Phase:** 1 — English-language desktop website  
-**Review status:** The documentation package is organized for portfolio review. It includes 80 selected completed checks derived from 112 exploratory records, six open defects and traceable supporting documentation. The evidence bundle is partial: 14 of 44 indexed evidence files are included.  
-**Test approach:** Exploratory manual testing, retrospective test-case structuring, defect reporting and traceability  
-**Evidence update:** 12 December 2026
+**Portfolio version:** v4.0 — documentation consistency update  
+**Phase 1 scope:** English-language desktop website only  
+**Recorded test environment:** macOS / Google Chrome; exact browser/OS builds and viewport were not consistently recorded  
+**Test approach:** Exploratory manual testing, retrospective test-case structuring, defect reporting and traceability
 
 ## Project overview
 
@@ -35,6 +34,8 @@ The 80 selected checks are a curated subset of the exploratory records, not a ne
 - Checkout required fields, basic input validation, consent controls and visible links before order submission
 
 ## Open defects
+
+**Example defect report:** [BUG-GC-001 — greeting input exceeds 50 characters](docs/bugs-preview.md), with [direct screenshot evidence](evidence/screenshots_2026-12-12/EVID-044_BUG-GC-001.webp).
 
 | Defect ID | Summary | Status |
 |---|---|---|
@@ -117,15 +118,6 @@ These are requirement-row counts, not test-case counts. A requirement may map to
 
 “I performed exploratory manual testing of an English-language desktop website. I retained 112 exploratory records, selected 80 completed checks and structured them into traceable test documentation. The selected set contains 71 PASS and 9 FAIL. I documented six open defects and prepared an SRS, test plan, test cases, RTM, risk register, execution/evidence register and test summary. I kept checkout testing safe and did not submit a real order or make a payment. I also distinguish screenshot evidence from verbal confirmation and clearly state the project limitations.”
 
-## Publication readiness
+## Publication note
 
-The documentation package is organized for portfolio review. The evidence bundle remains partial and requires a final content and publication-rights check before it is described as fully cleared for public release.
-
-- [x] Documentation and test artifacts are grouped into dedicated folders.
-- [x] The 14 included screenshots are stored under evidence/screenshots_2026-12-12/.
-- [x] README paths match the repository structure.
-- [ ] Verify all screenshot values are synthetic and contain no real personal, account or payment information.
-- [ ] Confirm that the screenshots are cleared for public redistribution.
-- [ ] Complete the final human review of evidence and supporting documents.
-
-The 80 selected checks, six open defects, 44 indexed evidence IDs and 14 included screenshots are retained as documented. No new execution, retest, defect fix or publication authorization is implied.
+This portfolio is prepared for review. The evidence bundle is partial (14 screenshot files from 44 indexed evidence IDs). The repository does not claim formal approval of screenshot redistribution rights or a completed manual privacy review. Only synthetic test data is intended; reviewers should not infer that publication clearance has been independently certified.
