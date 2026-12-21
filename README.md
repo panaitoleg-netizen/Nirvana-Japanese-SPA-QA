@@ -116,8 +116,10 @@ These are requirement-row counts, not test-case counts. A requirement may map to
 
 ## 60-second interview summary
 
-“I performed exploratory manual testing of an English-language desktop website. I retained 112 exploratory records, selected 80 completed checks and structured them into traceable test documentation. The selected set contains 71 PASS and 9 FAIL. I documented six open defects and prepared an SRS, test plan, test cases, RTM, risk register, execution/evidence register and test summary. I kept checkout testing safe and did not submit a real order or make a payment. I also distinguish screenshot evidence from verbal confirmation and clearly state the project limitations.”
+> "I did exploratory manual testing on the English desktop version of Nirvana Japanese SPA using macOS and Chrome. Out of 112 exploratory notes, I picked 80 completed checks (71 PASS, 9 FAIL) and organized them into an SRS, test plan, test cases, RTM, risk register, evidence log, and summary report. I logged six open defects — from a 50-character greeting limit bug with [a screenshot](https://github.com/panaitoleg-netizen/Nirvana-Japanese-SPA-QA/blob/main/evidence/screenshots_2026-12-12/EVID-044_BUG-GC-001.webp) to checkout phone validation where requirements still need clarification. I didn't submit real orders or payments, used synthetic test data, and kept screenshot evidence separate from verbal confirmation."
 
 ## Publication note
+
+> Working portfolio draft. Only 14 of 44 indexed screenshots (`EVID-031`–`EVID-044`) are included here, using synthetic test data. I haven't done a formal privacy or screenshot-licensing sign-off, so treat this bundle as an in-progress review set.
 
 This portfolio is prepared for review. The evidence bundle is partial (14 screenshot files from 44 indexed evidence IDs). The repository does not claim formal approval of screenshot redistribution rights or a completed manual privacy review. Only synthetic test data is intended; reviewers should not infer that publication clearance has been independently certified.
